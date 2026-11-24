@@ -92,6 +92,8 @@ Tasks whose solutions are implemented for [LeetCode](https://leetcode.com/):
 
 [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/)
 
+[37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/)
+
 [66. Plus One](https://leetcode.com/problems/plus-one/description/)
 
 [67. Add Binary](https://leetcode.com/problems/add-binary/description/)
