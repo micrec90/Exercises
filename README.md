@@ -90,6 +90,8 @@ Tasks whose solutions are implemented for [LeetCode](https://leetcode.com/):
 
 [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/description/)
 
+[36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/)
+
 [66. Plus One](https://leetcode.com/problems/plus-one/description/)
 
 [67. Add Binary](https://leetcode.com/problems/add-binary/description/)
